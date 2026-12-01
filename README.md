@@ -39,6 +39,8 @@ New Intranet Message
 <img width="800" height="160" alt="comex-magenta-bg" src="https://github.com/user-attachments/assets/403ee7e4-f60b-454c-91ea-68a1ff42aab9" />
 <img width="96" height="96" alt="comex-arrow" src="https://github.com/user-attachments/assets/abd0ef14-8bf3-44fa-83f7-44fb2459f869" />
 <img width="2000" height="416" alt="comex-intranet-banner" src="https://github.com/user-attachments/assets/2025e037-6fcf-45d3-b417-6aafe7e27f2b" />
+<img width="321" height="321" alt="PhotoshopExtension_Image" src="https://github.com/user-attachments/assets/a735fb99-b800-4678-850c-1e17ab8b7b5e" />
+
 
 
 
