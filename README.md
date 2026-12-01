@@ -40,6 +40,8 @@ New Intranet Message
 <img width="96" height="96" alt="comex-arrow" src="https://github.com/user-attachments/assets/abd0ef14-8bf3-44fa-83f7-44fb2459f869" />
 <img width="2000" height="416" alt="comex-intranet-banner" src="https://github.com/user-attachments/assets/2025e037-6fcf-45d3-b417-6aafe7e27f2b" />
 <img width="321" height="321" alt="PhotoshopExtension_Image" src="https://github.com/user-attachments/assets/a735fb99-b800-4678-850c-1e17ab8b7b5e" />
+<img width="648" height="112" alt="comex-button-onyx-body" src="https://github.com/user-attachments/assets/09f7a0b5-2fb3-45e7-ba02-a633783e84a5" />
+
 
 
 
